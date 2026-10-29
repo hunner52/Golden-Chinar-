@@ -21,8 +21,8 @@ module.exports = {
         offwhite: '#F9F5F0',
       },
       fontFamily: {
-        playfair: ['Playfair Display', 'Georgia', 'serif'],
-        inter: ['Inter', 'system-ui', 'sans-serif'],
+        playfair: ['Playfair Display', 'Noto Serif Devanagari', 'Georgia', 'serif'],
+        inter: ['Inter', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-up': 'fadeUp 0.8s ease forwards',

@@ -1,33 +1,30 @@
-import LoadingScreen from '@/components/ui/LoadingScreen';
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
+import type { Metadata } from 'next';
 import Hero from '@/components/sections/Hero';
-import Legacy from '@/components/sections/Legacy';
-import Process from '@/components/sections/Process';
-import Products from '@/components/sections/Products';
-import Manufacturing from '@/components/sections/Manufacturing';
-import PrivateLabel from '@/components/sections/PrivateLabel';
-import Quality from '@/components/sections/Quality';
+import WhyUs from '@/components/sections/WhyUs';
+import Explore from '@/components/sections/Explore';
 import Stats from '@/components/sections/Stats';
-import Contact from '@/components/sections/Contact';
+import CtaBand from '@/components/ui/CtaBand';
+import { pageMeta } from '@/lib/seo';
 
-export default function Page() {
+export const metadata: Metadata = {
+  ...pageMeta({
+    title: 'Golden Chinar | Kachi Ghani Mustard Oil Manufacturer Since 1992',
+    description:
+      "Golden Chinar — India's premium Kachi Ghani mustard oil manufacturer since 1992. AGMARK Grade 1, 100 TPD capacity. Trusted by leading FMCG brands. Private label & bulk supply.",
+    path: '/',
+  }),
+  title: { absolute: 'Golden Chinar | Kachi Ghani Mustard Oil Manufacturer Since 1992' },
+  alternates: { canonical: '/', languages: { 'en-IN': '/', 'hi-IN': '/hi' } },
+};
+
+export default function HomePage() {
   return (
     <>
-      <LoadingScreen />
-      <Navbar />
-      <main>
-        <Hero />
-        <Legacy />
-        <Products />
-        <Process />
-        <Manufacturing />
-        <PrivateLabel />
-        <Quality />
-        <Stats />
-        <Contact />
-      </main>
-      <Footer />
+      <Hero />
+      <WhyUs />
+      <Explore />
+      <Stats />
+      <CtaBand />
     </>
   );
 }
