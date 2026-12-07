@@ -1,7 +1,7 @@
 // Single place to change contact details used across the site.
 export const PHONE_DISPLAY = '+91 97838 20000';
 export const PHONE_TEL = '+919783820000';
-export const WHATSAPP_NUMBER = '919783820000'; // country code + number, no "+"
+export const WHATSAPP_NUMBER = '917428307799'; // country code + number, no "+"
 export const EMAIL = 'jvomsales@gmail.com';
 export const ADDRESS_LINE_1 = 'G-46, RIICO Industrial Area';
 export const ADDRESS_LINE_2 = 'Khairthal, District Alwar, Rajasthan — 301404';
